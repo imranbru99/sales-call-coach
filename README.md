@@ -6,6 +6,11 @@ The coach does not call a paid API. A track is present when one of its phrases a
 
 Website: https://imrandev.bd
 
+## Features
+
+- **The summary.** A substantive line has at least twelve characters after a speaker label such as Rep: or Maya Chen:. The summary starts with the first of those lines, ends with the last, then lists each hit with its excerpt and names every missing track.
+- **Harbor Tools scored 20.** Only the next step is present. Discovery, budget, timeline, and competitor are missing.
+
 ## Stack
 
 - Next.js 15 App Router, TypeScript, Tailwind CSS, ESLint
